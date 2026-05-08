@@ -21,4 +21,25 @@ It uses the [Github API](https://docs.github.com/en/rest) to get the user's rece
 ## How to Run 
 Clone the repo
 ```bash
-git clone
+git clone https://github.com/OveaTrint/github-activity-cli.git
+```
+
+Switch to project directory
+```bash
+cd git-activity-cli
+```
+
+Set an alias (Bash only)
+```bash
+alias github-activity="python main.py"
+```
+
+Run the program
+```bash
+github-activity <username>
+```
+
+Without Alias
+```bash
+python main.py <username>
+```
